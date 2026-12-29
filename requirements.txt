@@ -1,3 +1,6 @@
+customtkinter
+matplotlib
+pillow
 sqlalchemy
 pymysql
 python-dotenv

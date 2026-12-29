@@ -1,0 +1,17 @@
+# File kredensial lokal (jangan di-push ke GitHub)
+.env
+
+# Cache & bytecode Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Log & hasil cetak laporan lokal
+sistem_diy.log
+laporan/
+
+# File editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
